@@ -1,0 +1,6 @@
+{
+  "name": "Smart Irrigation Project Guide",
+  "description": "An interactive educational guide, assembly simulator, wiring planner and quiz for the Smart Salinity-Aware Irrigation graduation project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
